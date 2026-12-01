@@ -81,3 +81,31 @@ Range expression: `start..=end`. This is inclusive on both ends.
 If you don't know what your dependency is bringing into scope, each crate comes with
 documentation with instructions for using it. Use `cargo doc --open` will build documentation for all the dependencies locally and open it in the browser. 
 
+``` rust
+Ordering::Less => println!("Too small!")
+```
+Ordering is an enum that comes from the standard library. It has variants Less, Greater,
+and Equal, these are the three outcomes that are possible when comparing two values. 
+
+
+``` rust
+match ...
+```
+
+A match expression is made up of arms. An arm consists of a pattern to match against
+and the code to run if the value fits the arm's pattern. 
+
+``` rust
+    let guess: u32 = guess
+        .trim()
+        .parse()
+        .expect("Please type a number!")
+```
+Rust allows us to shadow the previous value of guess by letting us reuse the guess 
+variable name. 
+
+- `trim()` - eliminates any whitespace at the beginning and end
+- `parse()` - converts a string to another type
+- `:` - The colon after guess tells rust we'll annotate the variable's type. 
+
+u32 is an unsigned, 32 bit integer. 
