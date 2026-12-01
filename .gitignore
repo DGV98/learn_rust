@@ -2,3 +2,4 @@ target
 debug 
 *.pdb
 rustc-ice-*.txt
+rustlings
