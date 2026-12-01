@@ -1,4 +1,4 @@
-# learn_rust
+# Learning Rust
 This is a repository meant to track my progress and learning of Rust.
 
 I will be going through the [Rust Book](https://doc.rust-lang.org/book/)
