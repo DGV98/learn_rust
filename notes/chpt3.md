@@ -48,3 +48,53 @@ A number without a fractional component.
 
 ![alt text](image.png)
 
+`isize` and `usize` types depend on the architecture of the computer your program is running on.
+There are different types of number literals:
+
+- Decimal: 98_222
+- Hex: 0xff
+- Octal: 0o77
+- Binary: 0b1111_0000
+- Byte (u8 only): b'A'
+
+Integer's can overflow, in release mode, Rust performs two's complement wrapping.
+
+
+#### Floating Point Types
+
+For floats, there exists two types:
+
+- f32
+- f64
+
+#### Numeric Operations
+
+Rust supports basic mathematical operations. Addition, subtraction, division, multiplication
+remainder (%)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
