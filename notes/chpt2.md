@@ -51,3 +51,33 @@ read_line returns a `Result` value, which is an enumeration (enum). An enum is a
 can be in one of multiple possible states. `Result` can be either Ok or Err.
 
 If you don't call expect, you will get a warning. 
+
+``` rust
+println!("You guessed: {}")
+```
+Curly brackets can be used to format a string. 
+
+## Crates
+
+When adding a package (crate) to a project using the cargo.toml file, cargo checks
+the `[dependencies]` section and downloads any creates  that aren't downloaded when running
+cargo build. Cargo fetches the latest versions from the registry, a copy of data from 
+[Crates.io](https://crates.io/).
+Cargo creates the cargo.lock file to make sure that you are able to reproduce your project.
+
+If you want to update your dependencies run
+
+``` bash
+cargo update
+```
+This will ignore the cargo.lock file. 
+
+``` rust
+rand::rng().random_range(1..=100)
+```
+rng stands for random number generator. Then call random_range method.
+Range expression: `start..=end`. This is inclusive on both ends. 
+
+If you don't know what your dependency is bringing into scope, each crate comes with
+documentation with instructions for using it. Use `cargo doc --open` will build documentation for all the dependencies locally and open it in the browser. 
+
