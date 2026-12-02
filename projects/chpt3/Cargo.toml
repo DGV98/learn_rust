@@ -1,10 +1,11 @@
+bin = [
+    { name = "temp_conversion", path = "temp_conversion.rs" },
+    { name = "fib", path = "fib.rs" },
+]
+
 [package]
 name = "chpt3"
 version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-
-[[bin]]
-name = "temp_conversion"
-path = "temp_conversion.rs"
