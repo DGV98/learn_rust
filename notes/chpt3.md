@@ -81,6 +81,16 @@ Compound types can group multiple values into one type. Two primitive compound t
 
 
 
+#### Functions
+For the expressions that return from functions, dont forget to take out the 
+semicolon
+
+---
+
+Notes on this chapter are on my laptop, you will have to merge the two branches
+to avoid drift.
+
+
 
 
 
