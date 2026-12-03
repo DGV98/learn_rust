@@ -78,6 +78,61 @@ Compound types can group multiple values into one type. Two primitive compound t
 - arrays
 
 #### Tuple
+A way of grouping a number of values with a variety of types into one compound type.
+Fixed length, they cannot grow or shrink.
+
+Can declare and destructure like the following example:
+
+```rust
+fn main() {
+    let tup: (i32, f64, u8) = (500, 6.4, 1);
+    let (x, y, z) = tup;
+}
+```
+
+You can also access an element by using a period followed by the index `tup.1`, this would 
+be equal to 6.4 in the tuple above. Empty tuples have a special name called a *unit*, denoted
+(). Expressions implicitly return the unit value if they don't return any other value. 
+
+
+#### Array Type
+With an array, every element of an array must have the same type. Arrays in rust have a fixed
+length. Denoted with square brackets - `[1, 2, 3, 4]`.
+
+Arrays are useful when you want data allocated on the stack. 
+An arrays type is denoted by square brackets with the type and the size delimited by ;
+`[i32;5]`
+
+You can also initialize an array to contain the same value for each element by specifying the value
+followed by a semicolon and the length of the array: `[3;5]`
+
+Index using square brackets like python.
+
+## Functions
+
+Style: snake case
+parameters: variables that are a part of a functions signature
+arguments: concrete values for the parameters
+Must declare types for each parameter
+
+
+### Statements and Expressions
+
+- Statements: instructions that perform some action and do not return a value
+- Expressions: Evaluate to a resultant value
+
+Expressions do not include ending semicolons.
+
+
+### Functions with return values
+
+Must declare the type of a function after an arrow.
+`fn five() -> i32 {5}`
+You can return early from a function by using the return keyword and specifying a value.
+Most functions return the last expression implicitly.
+
+## Control Flow
+Most common constructs that let you control the flow of execution are if and loops
 
 
 
