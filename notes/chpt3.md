@@ -90,16 +90,16 @@ fn main() {
 }
 ```
 
-You can also access an element by using a period followed by the index `tup.1`, this would 
+You can also access an element by using a period followed by the index `tup.1`, this would
 be equal to 6.4 in the tuple above. Empty tuples have a special name called a *unit*, denoted
-(). Expressions implicitly return the unit value if they don't return any other value. 
+(). Expressions implicitly return the unit value if they don't return any other value.
 
 
 #### Array Type
 With an array, every element of an array must have the same type. Arrays in rust have a fixed
 length. Denoted with square brackets - `[1, 2, 3, 4]`.
 
-Arrays are useful when you want data allocated on the stack. 
+Arrays are useful when you want data allocated on the stack.
 An arrays type is denoted by square brackets with the type and the size delimited by ;
 `[i32;5]`
 
@@ -114,6 +114,8 @@ Style: snake case
 parameters: variables that are a part of a functions signature
 arguments: concrete values for the parameters
 Must declare types for each parameter
+For the expressions that return from functions, dont forget to take out the
+semicolon
 
 
 ### Statements and Expressions
@@ -130,15 +132,6 @@ Must declare the type of a function after an arrow.
 `fn five() -> i32 {5}`
 You can return early from a function by using the return keyword and specifying a value.
 Most functions return the last expression implicitly.
-
-## Control Flow
-Most common constructs that let you control the flow of execution are if and loops
-
-
-
-## Functions
-For the expressions that return from functions, dont forget to take out the
-semicolon
 
 ## Control Flow
 Conditions on if statements must be booleans, unlike python or js where things
@@ -193,12 +186,6 @@ fn main() {
     }
 }
 ```
-
-
----
-
-Notes on this chapter are on my laptop, you will have to merge the two branches
-to avoid drift.
 
 
 
