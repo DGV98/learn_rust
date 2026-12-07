@@ -111,7 +111,28 @@ to modify something we have a reference to.
 
 You can instead use a mutable reference. `&mut <variable>` works.
 Mutable references have a restriction, you cannot have multiple references to that value.
-Multiple mutable references to the same value will fail.
+Multiple mutable references to the same value will fail. This is done
+to prevent data races at compile time.
+
+We also cannot have a mutable reference while we have an immutable one to the
+same value. However there can be multiple immutable references, as users reading of the reference do will not affect others being able to read the reference.
+
+The compiles is able to tell that a reference is no longer being used at a point
+before the end of the scope.
+
+### Dangling Pointer
+Easy to create *dangling pointer* - a pointer that references a location in
+memory that may have been given to someone else - by freeing some memory
+while preserving a pointer to that memory.
+
+### Rules of References
+- At any given time, you can have either one mutable reference or any number of immutable references.
+- References must always be valid.
+
+## The Slice Type
+
+
+
 
 
 
