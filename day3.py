@@ -28,6 +28,7 @@ def is_square(pos, dist):
     
 # Will have to do this one later Not sure how to check for rotated squares
 def is_rotated_square(pos, dist):
+        
     pass
     
 i = 0
