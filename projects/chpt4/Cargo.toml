@@ -1,0 +1,8 @@
+bin = [{ name = "test_ref", path = "temp_ref.rs" }]
+
+[package]
+name = "chpt3"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]

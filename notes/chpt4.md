@@ -79,3 +79,40 @@ fn makes_copy(some_integer: i32) { // some_integer comes into scope
 
 This is a good example of ownership and Copy
 
+What if we want to let a function use a value but not take ownership. For that we use *references*
+
+## References and Borrowing
+A reference is like a pointer in that it's an address we can follow to access
+the data stored at that address. The data is owned by another variable.
+Unlike a pointer though, a reference is guaranteed to point to a valid value of a particular type for the life of that reference.
+
+You can define a function that has a reference to an object like so:
+
+``` rust
+fn main() {
+    let s1 = String::from("hello");
+
+    let len = calculate_length(&s1);
+
+    println!("The length of '{s1}' is {len}.");
+}
+
+fn calculate_length(s: &String) -> usize {
+    s.len()
+}
+```
+Using `&`, you can pass in reference types to functions. Ampersands represent
+references, and they allow you to refer to some value without taking ownership of it. With references, there is no need to return the values in order to give
+back ownership, because we never had ownership.
+
+The action of creating a reference is called *borrowing*.
+Since variables are immutable by default, so are references. We are not allowed
+to modify something we have a reference to.
+
+You can instead use a mutable reference. `&mut <variable>` works.
+Mutable references have a restriction, you cannot have multiple references to that value.
+Multiple mutable references to the same value will fail.
+
+
+
+
