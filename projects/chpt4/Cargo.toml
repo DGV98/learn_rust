@@ -1,4 +1,4 @@
-bin = [{ name = "test_ref", path = "temp_ref.rs" }]
+bin = [{ name = "test_ref", path = "test_ref.rs" }]
 
 [package]
 name = "chpt3"

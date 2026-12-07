@@ -130,6 +130,22 @@ while preserving a pointer to that memory.
 - References must always be valid.
 
 ## The Slice Type
+Slices let you reference a contiguous sequence of elements in a collection.
+A slice is a kind of reference, so it does not have ownership.
+
+### String Slices
+A string slice is a reference to a contiguous sequence of the elements of a String. An example:
+
+``` rust
+let s = String::from("hello world");
+let hello= &s[0..5];
+let world = &s[6..11];
+let w1 = &s[::5]; // this is valid too
+let w2 = &s[6::]; // this is also valid
+```
+
+Because we are using slices, the compiler is able to catch bugs that would
+have been otherwise allowed.
 
 
 
