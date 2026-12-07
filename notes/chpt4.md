@@ -147,6 +147,17 @@ let w2 = &s[6::]; // this is also valid
 Because we are using slices, the compiler is able to catch bugs that would
 have been otherwise allowed.
 
+### Other Slices
+
+For other types of slices, we want to reference them and add the slicing:
+
+``` rust
+let a = [1, 2, 3, 4, 5];
+let slice = &a[1..3];
+```
+
+The slice has a type of `&[i32]`.
+
 
 
 
