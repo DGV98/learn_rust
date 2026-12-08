@@ -79,6 +79,42 @@ Since the username was moved to this instance, we would no longer be able to use
 user1, since `String` in the username field of user1 was moved into user2 (user2
 has ownership).
 
+### Creating Different Types w/ tuple structs
+
+Rust also supports structs that look similar to tuples, called _tuple structs_.
+These structs have the added meaning the struct name provides, but don't have
+names associated with their fields, just the types in the fields.
+
+Example:
+
+```rust
+struct Color(i32, i32, i32);
+struct Point(i32, i32, i32);
+
+fn main() {
+    let black = Color(0, 0, 0);
+    let origin = Point(0, 0, 0);
+}
+```
+
+Note that the black and origin values are of different types. ==Each struct you
+define is its own type, even if the fields within the struct have the same
+type==
+
+### Unit Like Structs
+
+These are structs with no fields. These are useful when you want to implement a
+trait on a type but don't have any data that you want to store in the type
+itself.
+
+```rust
+struct AlwaysEqual;
+
+fn main() {
+    let subject = AlwaysEqual;
+}
+```
+
 ## An Example Program Using Structs
 
 ## Methods

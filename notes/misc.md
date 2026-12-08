@@ -31,3 +31,5 @@ intellisense.
 ## Neovim
 
 **_Add the steps for neovim here_**
+Will need to add markdown instructions for line wrapping (it will be good to add
+it for portfolio site as well, to keep things consistent)
