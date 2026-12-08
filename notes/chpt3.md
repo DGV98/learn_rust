@@ -1,18 +1,21 @@
 # Chapter 3
 
 ## Variables and Mutability
+
 - Variables are immutable
 - Compile time errors when attempting to change a value that is designated as immutable
 - Adding `mut` in front of the variable name allows them to be mutable
 
 ### Declaring Constants
+
 Constants are values that are bound to a name and are not allowed to change.
 You are not allowed to use mut with constants. Always immutable. The type of the
 value must be annotated. Instead of `let`, use `const`.
 
-The naming convention for constants is all capital letters delimited by _
+The naming convention for constants is all capital letters delimited by \_
 
 ### Shadowing
+
 You can declare a new variable with the same name as a previous variable.
 "In effect, the second variable overshadows the first, taking any uses of the
 variable name to itself until either it itself is shadowed or the scope ends." - from the book
@@ -21,16 +24,19 @@ It is different from mut as we would get a compile time error if we accidentally
 to the variable without using the let keyword. The other difference is that we can change
 the type of the variable using let and shadowing the previous value.
 
-``` rust
+```rust
 let mut spaces = "    ";
 spaces = spaces.len();
 ```
+
 We would get a compile time error in the above case.
 
 ## Data Types
+
 Rust is statically typed, it must know types of all variables at compile time.
 
 ### Scalar Types
+
 Represents a single value. There are four primary scalar types:
 
 - integers
@@ -39,6 +45,7 @@ Represents a single value. There are four primary scalar types:
 - characters
 
 #### Integer Types
+
 A number without a fractional component.
 
 ![alt text](image.png)
@@ -54,30 +61,35 @@ There are different types of number literals:
 
 Integer's can overflow, in release mode, Rust performs two's complement wrapping.
 
-
 #### Floating Point Types
+
 For floats, there exists two types:
 
 - f32
 - f64
 
 #### Numeric Operations
+
 Rust supports basic mathematical operations. Addition, subtraction, division, multiplication
 remainder (%)
 
 #### Boolean Type
+
 true or false, boolean types are one byte in size.
 
 #### The Character Type
+
 Char type is 4 bytes in size and we specify them with '', single quotes
 
 ### Compound Types
+
 Compound types can group multiple values into one type. Two primitive compound types:
 
 - tuples
 - arrays
 
 #### Tuple
+
 A way of grouping a number of values with a variety of types into one compound type.
 Fixed length, they cannot grow or shrink.
 
@@ -91,11 +103,11 @@ fn main() {
 ```
 
 You can also access an element by using a period followed by the index `tup.1`, this would
-be equal to 6.4 in the tuple above. Empty tuples have a special name called a *unit*, denoted
+be equal to 6.4 in the tuple above. Empty tuples have a special name called a _unit_, denoted
 (). Expressions implicitly return the unit value if they don't return any other value.
 
-
 #### Array Type
+
 With an array, every element of an array must have the same type. Arrays in rust have a fixed
 length. Denoted with square brackets - `[1, 2, 3, 4]`.
 
@@ -117,14 +129,12 @@ Must declare types for each parameter
 For the expressions that return from functions, dont forget to take out the
 semicolon
 
-
 ### Statements and Expressions
 
 - Statements: instructions that perform some action and do not return a value
 - Expressions: Evaluate to a resultant value
 
 Expressions do not include ending semicolons.
-
 
 ### Functions with return values
 
@@ -134,6 +144,7 @@ You can return early from a function by using the return keyword and specifying 
 Most functions return the last expression implicitly.
 
 ## Control Flow
+
 Conditions on if statements must be booleans, unlike python or js where things
 can be falsy.
 
@@ -151,7 +162,7 @@ in the iteration and go to the next iteration.
 
 You can return an expression after the break such as:
 
-``` rust
+```rust
 fn main() {
     let mut counter = 0;
 
@@ -166,6 +177,7 @@ fn main() {
     println!("The result is {result}");
 }
 ```
+
 You can also return from a loop, break exits the current loop, return always
 exits the current function.
 
@@ -177,7 +189,7 @@ continue executing.
 
 You can also use a `for` loop to loop over the elements of a collection.
 
-``` rust
+```rust
 fn main() {
     let a = [10, 20, 30, 40, 50];
 
@@ -186,25 +198,3 @@ fn main() {
     }
 }
 ```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
